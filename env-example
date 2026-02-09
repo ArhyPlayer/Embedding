@@ -1,0 +1,20 @@
+# Пример файла окружения для проекта
+
+# Токен Telegram-бота
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+
+# Ключ доступа к OpenAI (или совместимому API)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Ключ доступа к Pinecone
+PINECONE_API_KEY=your_pinecone_api_key_here
+
+# Имя индекса Pinecone для памяти бота
+PINECONE_INDEX_NAME=assistant-memories-index
+
+# Модель для построения эмбеддингов
+EMBEDDING_MODEL=text-embedding-3-small
+
+# Модель чата для генерации ответов
+CHAT_MODEL=gpt-5-mini
+
